@@ -14,4 +14,4 @@ Bem-vindo ao SaborConecta, uma plataforma inovadora desenvolvida para unir agro 
 
 LINK MIRO: https://miro.com/welcomeonboard/ZW1ET3ZhV2pmTThUTjFwZ1BUR1VmMHFjSWROemxmQ1MyV1pCbnFyWjFWWXFFMndZUVVtTHRjU1JIOUpGdEFrWXwzNDU4NzY0NTgwOTA4NDAwNzY4fDI=?share_link_id=241902386135
 
-LINK YOUTUBE: https://youtu.be/8umygcM3zPE?si=PI5CTKeQ3Tr8M1jD
+LINK YOUTUBE: https://youtu.be/7CCnxy8MD8I?si=Ycbdf7G3AQH2E1uj
