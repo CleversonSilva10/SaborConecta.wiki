@@ -16,7 +16,7 @@
 
 ### 4) Visão de Desenvolvimento - Diagrama de Pacotes e Diagrama de Componentes
 
-<img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/729d97c0-34f4-41b3-9888-266c7d897bab" alt="Diagrama de Classe" width="1200" height="300">
+<img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/729d97c0-34f4-41b3-9888-266c7d897bab" alt="Diagrama de Classe" width="1500" height="300">
 
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/62b7820c-347a-4592-a2e6-dc39c4470b2c" alt="Diagrama de Classe" width="1000" height="300">
 
