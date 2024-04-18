@@ -7,6 +7,7 @@ Autores:
 * Cleverson Pereira da Silva - RA: 10391119
 * Felipe Nakandakari dos Santos RA: 10395160
 * Gustavo Teixeira dos Santos RA: 10392083
+* Rafael Joo Seong RA: 10313890
 
 Visão Geral
 
