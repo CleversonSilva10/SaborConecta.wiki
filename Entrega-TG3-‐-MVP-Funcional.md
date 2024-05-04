@@ -15,4 +15,6 @@
 
 LINK DO VIDEO (APRESENTAÇÃO) - https://www.youtube.com/watch?v=KGQ0akDGj6E
 
+DOWNLOAD DO APK - CASO QUEIRA INSTALAR https://drive.google.com/file/d/1KWiaoDMVih4j3bFx_amj8CL8P-TVrXJB/view?usp=drive_link
+
 LINK DO REPOSITORIO DO APP: https://github.com/CleversonSilva10/SaborConecta-App/tree/master
