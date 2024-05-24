@@ -13,6 +13,8 @@ GITHUB Actions: https://github.com/CleversonSilva10/SaborConecta-App/actions
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/639c4e82-d4bf-4c9d-86d3-6d4650c0b67b" alt="" height="300" width="800">
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/723ef812-322e-455d-9c06-3df285c4bfdb" alt="" height="400" width="800">
 
+### Autenticação de Usuario - (Ainda vamos realizar teste unitário em Login)
+<img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/3f4b33bd-2463-4c28-bf99-57fcf644b98e" alt="" height="500" width="900">
 
 ### Modificar regras do banco de dados - Somente usuário autenticado por ter acesso ao banco de dados (Requisito Não Funcional - Segurança).
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/2b4833d8-bf78-4580-b8ec-980bc9f3b78a" alt="" height="500" width="900">
