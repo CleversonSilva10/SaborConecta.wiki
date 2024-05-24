@@ -23,4 +23,4 @@ GITHUB Actions: https://github.com/CleversonSilva10/SaborConecta-App/actions
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/c36b7451-1978-497f-90e6-0c5ef4cd856e" alt="" height="600" width="600">
 
 ### Pipeline configurado corretamente e validando o teste unitário.
-<img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/1c1f8c3f-01c2-4422-bb0a-92ec78624deb" alt="" height="600" width="1000">
+<img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/1c1f8c3f-01c2-4422-bb0a-92ec78624deb" alt="" height="600" width="1100">
