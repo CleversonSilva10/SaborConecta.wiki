@@ -7,13 +7,23 @@ GITHUB Actions: https://github.com/CleversonSilva10/SaborConecta-App/actions
 ### Implementação de visualização de produto por categoria.
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/f58ad403-3b7c-436b-b277-fe391eac1322" alt="" height="300" width="800">
 
-### Resetar senha do usuário (Requisito Não Funcional - Segurança).
+### Criptografia dos dados do usuario - Salvando no banco de dados
+<img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/861a9610-a808-49dc-92b0-f70aa12eed96" alt="" height="300" width="800">
+
+### Descriptografia dos dados para apresentar na aplicação - Salvando no banco de dados
+<img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/78796c87-2300-46f8-a914-a89103e4b49b" alt="" height="300" width="750">
+
+### Teste unitario com criptografia e descriptografia 
+<img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/c190ec7c-498a-4190-84f3-a7e511a55c55" alt="" height="500" width="600">
+
+
+### Resetar senha do usuário
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/8badce4c-dcf0-46da-a6db-6e78129037a8" alt="" height="300" width="800">
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/4bd4fe0b-e04f-47c5-9dc8-43a700ccfa6a" alt="" height="400" width="800">
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/639c4e82-d4bf-4c9d-86d3-6d4650c0b67b" alt="" height="300" width="800">
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/723ef812-322e-455d-9c06-3df285c4bfdb" alt="" height="400" width="800">
 
-### Autenticação de Usuario - (Ainda vamos realizar teste unitário em Login)
+### Autenticação de Usuario
 <img src="https://github.com/CleversonSilva10/SaborConecta/assets/94580080/3f4b33bd-2463-4c28-bf99-57fcf644b98e" alt="" height="500" width="900">
 
 ### Modificar regras do banco de dados - Somente usuário autenticado por ter acesso ao banco de dados (Requisito Não Funcional - Segurança).
