@@ -1,3 +1,5 @@
+Apresentação: https://www.youtube.com/watch?v=MqikRVWXqhc
+
 SPRINT JIRA: https://mackenzista-team-qq35la2r.atlassian.net/jira/software/projects/SCRUM/boards/1?sprintStarted=true
 
 Repositório do APP: https://github.com/CleversonSilva10/SaborConecta-App/tree/master
